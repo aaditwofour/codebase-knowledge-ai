@@ -6,7 +6,7 @@ Local, free, AI-powered codebase Q&A tool. Everything runs on your machine via O
 1. Install [Ollama](https://ollama.com).
 2. `ollama pull llama3`
 3. `ollama pull nomic-embed-text`
-4. Start Ollama: `ollama serve` (runs on http://localhost:11434)
+4. Start Ollama: `ollama serve` (runs on http://127.0.0.1:11434)
 
 ## Features
 - **Project Indexing**: Analyzes your source code using Babel AST and AI summaries.
@@ -14,6 +14,7 @@ Local, free, AI-powered codebase Q&A tool. Everything runs on your machine via O
 - **Code Graph**: Visualizes call graphs and identifies references.
 - **Semantic Search**: Find code entities using vector embeddings.
 - **REST API**: Serve your codebase knowledge via a Fastify API.
+- **Cinematic Dashboard**: Premium Vite/React dashboard for visual oversight.
 
 ## Installation
 ```bash
