@@ -1,0 +1,16 @@
+{
+  "include": ["**/*.js", "**/*.jsx", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules/**", "dist/**", "build/**", ".ckaidb/**", "coverage/**"],
+  "ollama": {
+    "host": "http://localhost:11434",
+    "chatModel": "llama3",
+    "embedModel": "nomic-embed-text"
+  },
+  "indexing": {
+    "batchSize": 10,
+    "maxSnippetLines": 40
+  },
+  "api": {
+    "port": 3747
+  }
+}

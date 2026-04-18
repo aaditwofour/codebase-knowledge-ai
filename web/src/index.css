@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Space+Grotesk:wght@300;500;700&display=swap');
+
+:root {
+  --bg-deep: #05070a;
+  --bg-surface: #111417;
+  --bg-surface-elevated: #1d2023;
+  --accent-cyan: #00f2ff;
+  --text-primary: #e1fdff;
+  --text-secondary: #b9cacb;
+  --outline: rgba(132, 148, 149, 0.2);
+  --glass-bg: rgba(29, 32, 35, 0.4);
+  --glass-blur: blur(20px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+  cursor: crosshair;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Space Grotesk', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Base Monolith Style */
+.monolith {
+  border-radius: 0 !important;
+  border: 1px solid var(--outline);
+}
+
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+/* Key Micro-interactions */
+.glow-on-hover:hover {
+  box-shadow: 0 0 20px rgba(0, 242, 255, 0.1);
+  border-color: var(--accent-cyan);
+}
+
+.scanline {
+  position: relative;
+  overflow: hidden;
+}
+
+.scanline::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent);
+  animation: scan 3s linear infinite;
+}
+
+@keyframes scan {
+  from { left: -100%; }
+  to { left: 100%; }
+}
+
+/* Cinematic Transitions */
+.reveal {
+  animation: revealEffect 0.8s ease-out forwards;
+}
+
+@keyframes revealEffect {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-cyan);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00dbe7;
+}
